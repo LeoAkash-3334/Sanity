@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanity AI | Mental Health Matters</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">
+<i class="fa-solid fa-brain"></i> Sanity
+</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="ai-chat.html" class="active">AI Chat</a></li>
+<li><a href="counselors.html">Counselors</a></li>
+<li><a href="psychiatrists.html">Psychiatrists</a></li>
+<li><a href="appointment.html">Appointments</a></li>
+<li><a href="resources.html">Resources</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-right">
+<button id="theme-btn">
+<i class="fa-solid fa-moon"></i>
+</button>
+<div class="menu-btn">
+<i class="fa-solid fa-bars"></i>
+</div>
+</div>
+</nav>
+</header>
+
+<section class="chat-page">
+<div class="chat-sidebar">
+<h2>🧠 Sanity AI</h2>
+<button id="newChat">
+<i class="fa-solid fa-plus"></i> New Chat
+</button>
+<div class="chat-info">
+<p>Mental Health Matters.</p>
+</div>
+</div>
+
+<div class="chat-container">
+<div class="chat-header">
+<h2>Talk with Sanity AI</h2>
+<p>Powered by Gemini</p>
+</div>
+
+<div id="chatBox" class="chat-box">
+<div class="message bot">
+<div class="avatar">🤖</div>
+<div class="bubble">
+Hello 👋
+<br><br>
+I'm Sanity AI.
+I'm here to listen, support and guide you.
+How are you feeling today?
+</div>
+</div>
+</div>
+
+<div class="chat-input">
+<input type="text" id="userInput" placeholder="Type your message...">
+<button id="sendBtn">
+<i class="fa-solid fa-paper-plane"></i>
+</button>
+</div>
+</div>
+</section>
+
+<script src="js/script.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>

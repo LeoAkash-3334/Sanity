@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Counselors | Sanity</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/counselors.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">
+<i class="fa-solid fa-brain"></i> Sanity
+</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="ai-chat.html">AI Chat</a></li>
+<li><a href="counselors.html" class="active">Counselors</a></li>
+<li><a href="psychiatrists.html">Psychiatrists</a></li>
+<li><a href="appointment.html">Appointments</a></li>
+<li><a href="resources.html">Resources</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-right">
+<button id="theme-btn"><i class="fa-solid fa-moon"></i></button>
+<div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+</div>
+</nav>
+</header>
+
+<section class="page-title">
+<h1>Meet Our Counselors</h1>
+<p>Mental Health Matters.</p>
+</section>
+
+<section class="search-section">
+<input type="text" id="searchInput" placeholder="Search counselor...">
+<select id="filter">
+<option value="all">All Specializations</option>
+<option>Anxiety</option>
+<option>Depression</option>
+<option>Stress</option>
+<option>Relationship</option>
+<option>Career</option>
+</select>
+</section>
+
+<section class="counselor-grid" id="counselorGrid">
+<div class="counselor-card" data-name="Sarah Johnson" data-type="Anxiety">
+<img src="assets/images/c1.jpg" alt="Sarah Johnson">
+<h3>Dr. SS Rajamouli</h3>
+<p class="specialization">Anxiety Counselor</p>
+<div class="details">
+<span><i class="fa-solid fa-star"></i> 4.9</span>
+<span>12 Years</span>
+</div>
+<p class="fee">Rs.2500 / Session</p>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+
+<div class="counselor-card" data-name="Emily Davis" data-type="Depression">
+<img src="assets/images/c2.jpg" alt="Emily Davis">
+<h3>Dr. Happy Singh</h3>
+<p class="specialization">Depression Counselor</p>
+<div class="details">
+<span><i class="fa-solid fa-star"></i> 4.8</span>
+<span>10 Years</span>
+</div>
+<p class="fee">Rs.2500 / Session</p>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+
+<div class="counselor-card" data-name="James Wilson" data-type="Stress">
+<img src="assets/images/c3.jpg" alt="James Wilson">
+<h3>Dr. Samir Kumar Sett</h3>
+<p class="specialization">Stress Management</p>
+<div class="details">
+<span><i class="fa-solid fa-star"></i> 4.7</span>
+<span>15 Years</span>
+</div>
+<p class="fee">Rs.1000 / Session</p>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+
+<div class="counselor-card" data-name="Olivia Brown" data-type="Relationship">
+<img src="assets/images/c4.jpg" alt="Olivia Brown">
+<h3>Dr. Prasanta Dutta</h3>
+<p class="specialization">Relationship Counselor</p>
+<div class="details">
+<span><i class="fa-solid fa-star"></i> 4.9</span>
+<span>8 Years</span>
+</div>
+<p class="fee">Rs.1500 / Session</p>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+
+<div class="counselor-card" data-name="Daniel Thomas" data-type="Career">
+<img src="assets/images/c5.jpg" alt="Daniel Thomas">
+<h3>Dr. Tapas Roy</h3>
+<p class="specialization">Career Counseling</p>
+<div class="details">
+<span><i class="fa-solid fa-star"></i> 4.8</span>
+<span>11 Years</span>
+</div>
+<p class="fee">Rs.1400 / Session</p>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+
+<div class="counselor-card" data-name="Sophia Lee" data-type="Stress">
+<img src="assets/images/c6.jpg" alt="Sophia Lee">
+<h3>Dr. Sekhar Holmes</h3>
+<p class="specialization">Stress Management</p>
+<div class="details">
+<span><i class="fa-solid fa-star"></i> 5.0</span>
+<span>14 Years</span>
+</div>
+<p class="fee">Rs.1200 / Session</p>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+</section>
+
+<footer>
+<div class="footer-content">
+<h2>🧠 Sanity</h2>
+<p>Mental Health Matters.</p>
+<div class="social">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-linkedin"></i>
+</div>
+</div>
+<p class="copyright">© 2026 Sanity</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/counselors.js"></script>
+</body>
+</html>

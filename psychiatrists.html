@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Psychiatrists | Sanity</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/psychiatrists.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">
+<i class="fa-solid fa-brain"></i> Sanity
+</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="ai-chat.html">AI Chat</a></li>
+<li><a href="counselors.html">Counselors</a></li>
+<li><a class="active" href="psychiatrists.html">Psychiatrists</a></li>
+<li><a href="appointment.html">Appointments</a></li>
+<li><a href="resources.html">Resources</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-right">
+<button id="theme-btn">
+<i class="fa-solid fa-moon"></i>
+</button>
+<div class="menu-btn">
+<i class="fa-solid fa-bars"></i>
+</div>
+</div>
+</nav>
+</header>
+
+<section class="page-title">
+<h1>Licensed Psychiatrists</h1>
+<p>Mental Health Matters.</p>
+</section>
+
+<section class="doctor-search">
+<input type="text" id="doctorSearch" placeholder="Search psychiatrist...">
+</section>
+
+<section class="doctor-container" id="doctorContainer">
+
+<div class="doctor-card" data-name="David Miller">
+<img src="assets/images/p1.jpg" alt="Dr. David Miller">
+<div class="doctor-info">
+<h2>Dr. Arath Nath</h2>
+<span class="badge">Available Today</span>
+<p class="role">Consultant Psychiatrist</p>
+<div class="rating">
+★★★★★ <span>5.0</span>
+</div>
+<p><i class="fa-solid fa-user-doctor"></i> 18 Years Experience</p>
+<p><i class="fa-solid fa-language"></i> English • Hindi</p>
+<div class="tags">
+<span>Anxiety</span>
+<span>OCD</span>
+<span>Depression</span>
+<span>Bipolar</span>
+</div>
+<h3>Rs.1400 / Session</h3>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+</div>
+
+<div class="doctor-card" data-name="Sophia Wilson">
+<img src="assets/images/p2.jpg" alt="Dr. Sophia Wilson">
+<div class="doctor-info">
+<h2>Dr. Akash Nath</h2>
+<span class="badge">Online</span>
+<p class="role">Senior Psychiatrist</p>
+<div class="rating">
+★★★★★ <span>4.9</span>
+</div>
+<p><i class="fa-solid fa-user-doctor"></i> 14 Years Experience</p>
+<p><i class="fa-solid fa-language"></i> English • Bengali</p>
+<div class="tags">
+<span>Stress</span>
+<span>PTSD</span>
+<span>Depression</span>
+</div>
+<h3>Rs.2000 / Session</h3>
+<button onclick="location.href='appointment.html'">Book Appointment</button>
+</div>
+</div>
+
+</section>
+
+<footer>
+<div class="footer-content">
+<h2>🧠 Sanity</h2>
+<p>Mental Health Matters.</p>
+</div>
+<p class="copyright">© 2026 Sanity</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/psychiatrists.js"></script>
+</body>
+</html>

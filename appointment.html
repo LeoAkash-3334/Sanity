@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Book Appointment | Sanity</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/appointment.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">
+<i class="fa-solid fa-brain"></i> Sanity
+</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="ai-chat.html">AI Chat</a></li>
+<li><a href="counselors.html">Counselors</a></li>
+<li><a href="psychiatrists.html">Psychiatrists</a></li>
+<li><a class="active" href="appointment.html">Appointments</a></li>
+<li><a href="resources.html">Resources</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-right">
+<button id="theme-btn"><i class="fa-solid fa-moon"></i></button>
+<div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+</div>
+</nav>
+</header>
+
+<section class="appointment">
+<div class="appointment-card">
+<h1>Book Appointment</h1>
+<p>Mental Health Matters.</p>
+<form id="appointmentForm">
+<div class="row">
+<input type="text" id="name" placeholder="Full Name" required>
+<input type="email" id="email" placeholder="Email Address" required>
+</div>
+
+<div class="row">
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<select id="doctor" required>
+<option value="">Choose Professional</option>
+<option>Dr. Sarah Johnson</option>
+<option>Dr. Emily Davis</option>
+<option>Dr. David Miller</option>
+<option>Dr. Sophia Wilson</option>
+</select>
+</div>
+
+<div class="row">
+<input type="date" id="date" required>
+<select id="time">
+<option>09:00 AM</option>
+<option>10:00 AM</option>
+<option>11:00 AM</option>
+<option>01:00 PM</option>
+<option>03:00 PM</option>
+<option>05:00 PM</option>
+</select>
+</div>
+
+<div class="consultation">
+<h3>Consultation Type</h3>
+<label><input type="radio" name="type" checked> Video Call</label>
+<label><input type="radio" name="type"> Audio Call</label>
+<label><input type="radio" name="type"> Chat Session</label>
+</div>
+
+<textarea id="reason" rows="5" placeholder="Tell us briefly how we can help you..."></textarea>
+
+<button type="submit">Book Appointment</button>
+</form>
+</div>
+</section>
+
+<div id="successModal" class="modal">
+<div class="modal-content">
+<i class="fa-solid fa-circle-check"></i>
+<h2>Appointment Booked!</h2>
+<p>Your request has been submitted successfully.</p>
+<button onclick="closeModal()">Done</button>
+</div>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/appointment.js"></script>
+</body>
+</html>

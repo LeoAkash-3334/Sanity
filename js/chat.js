@@ -1,5 +1,5 @@
 const API_KEY = "AQ.Ab8RN6JZZNEF5rrqTOki-0sytV1gxBqBcWIo2NZz0kOQM9zAkQ";
-const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${API_KEY}`;
+const API_URL = `const API_URL = `https:generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
 
 const chatBox = document.getElementById("chatBox");
 const input = document.getElementById("userInput");
